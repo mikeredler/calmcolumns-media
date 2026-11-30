@@ -1,0 +1,38 @@
+# CalmColumnsCo
+
+> Calm, simple Google Sheets budget templates. Instant digital downloads, sold on Etsy and Gumroad. The sheets organize the numbers you enter. They are not financial advice.
+
+CalmColumnsCo is a small shop of budget spreadsheet templates made for Google Sheets (free Google account). After purchase, download the .xlsx file and the Start Here PDF, upload the spreadsheet to Google Drive, and choose File > Save as Google Sheets. Yellow cells are for your numbers. Nothing is shipped.
+
+Shop: [Etsy](https://calmcolumnsco.etsy.com) · [Gumroad](https://calmcolumnsco.gumroad.com)
+Link page: https://mikeredler.github.io/calmcolumns-media/links/
+Support: calmcolumnsco@proton.me
+
+## Key answers
+
+- Templates are made for Google Sheets, not claimed as Excel workbooks.
+- There is a free template: the Paycheck Budget Starter, a one-paycheck budget (take-home pay, bills, savings, leftover). On Gumroad you can set the price to $0, or pay what you want.
+- Paycheck Budget is the paid version ($7.99). Bills auto-assign to the paycheck that lands first, you can move any bill to paycheck 1 or 2, you see what's left on each payday, and you get a warning if a paycheck runs short.
+- Simple Monthly Budget ($4.99) is a one-tab monthly budget with planned vs actual. The difference column turns red when you're over. Charts update automatically.
+- The 2027 Budget Planner ($14.99) has a Setup tab, 12 monthly tabs (January to December 2027), and an annual dashboard. Overspending highlights in red. Charts update automatically.
+- The Debt Snowball & Avalanche Calculator ($9.99) holds up to 8 debts. Switch snowball (smallest balance first) or avalanche (highest APR first) in one click. You see a payoff month, estimated total interest, and a payoff chart.
+- The Irregular Income & Freelancer Budget ($9.99) can set aside a tax percentage you choose and calculates a safe monthly budget from your lowest-earning month after tax. It is not tax or financial advice.
+- The Christmas Budget Planner ($7.99) tracks gifts by person plus hosting, decor, travel, and charity, and shows budget vs spent vs left.
+- Sample numbers in the sheets are only examples. These are planning tools, not financial, tax, or credit advice.
+
+## Templates
+
+- [Paycheck Budget Starter (free)](https://calmcolumnsco.gumroad.com/l/paycheck-budget-starter-free): A free one-paycheck Google Sheets budget. Take-home pay, bills, savings, everyday spending, and leftover. Formulas are already in the sheet.
+- [Paycheck Budget ($7.99)](https://calmcolumnsco.gumroad.com/l/paycheck-budget) · [Etsy](https://www.etsy.com/listing/4597075314): See which paycheck pays which bill, what's left on each payday, and a warning if one runs short.
+- [Simple Monthly Budget ($4.99)](https://calmcolumnsco.gumroad.com/l/simple-monthly-budget) · [Etsy](https://www.etsy.com/listing/4607121331): One tab to plan your month, track what you spend, and see what's left. Charts update automatically.
+- [Christmas Budget Planner ($7.99)](https://calmcolumnsco.gumroad.com/l/christmas-budget-planner) · [Etsy](https://www.etsy.com/listing/4596695533): Track every gift by person, plus hosting, decor and travel, and see budget vs spent vs left.
+- [2027 Budget Planner ($14.99)](https://calmcolumnsco.gumroad.com/l/2027-budget-planner) · [Etsy](https://www.etsy.com/listing/4596462527): Plan 2027 once, enter actuals each month, and the annual dashboard fills in. Overspending highlights in red.
+- [Debt Snowball & Avalanche Calculator ($9.99)](https://calmcolumnsco.gumroad.com/l/debt-snowball) · [Etsy](https://www.etsy.com/listing/4596460683): Enter up to 8 debts, switch snowball or avalanche in one click, and see each payoff month and estimated interest.
+- [Irregular Income & Freelancer Budget ($9.99)](https://calmcolumnsco.gumroad.com/l/freelancer-irregular-income-budget) · [Etsy](https://www.etsy.com/listing/4596458365): A budget for uneven income, with a tax set-aside you choose and a safe monthly number based on your slowest month.
+
+## Pages
+
+- [Link page](https://mikeredler.github.io/calmcolumns-media/links/): Store buttons, template Q&A, and FAQ.
+- [Free Paycheck Budget Starter page](https://mikeredler.github.io/calmcolumns-media/free-budget-sheet/): What's inside the free sheet and how to use it.
+- [Etsy shop](https://calmcolumnsco.etsy.com)
+- [Gumroad shop](https://calmcolumnsco.gumroad.com)
